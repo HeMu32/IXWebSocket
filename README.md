@@ -1,3 +1,5 @@
+Forked from https://github.com/machinezone/IXWebSocket
+
 ## Hello world
 
 (note from the main developer, sadly I don't have too much time to devote to this library anymore, maybe it's time to pass the maintenance to someone else more motivated ?)
